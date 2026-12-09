@@ -1,0 +1,33 @@
+
+Sat2Farm Automation
+│
+├── features/
+│   ├── Login.feature
+│   ├── FarmCreation.feature
+│   ├── SoilMoisture.feature
+│   ├── Weather.feature
+│   └── LSWI.feature
+│
+├── step-definitions/
+│
+├── pages/
+│   ├── LoginPage.ts
+│   ├── FarmPage.ts
+│   ├── SoilMoisturePage.ts
+│   ├── WeatherPage.ts
+│   └── LSWIPage.ts
+│
+├── support/
+│   ├── hooks.ts
+│   └── World.ts
+│
+├── utils/
+│   ├── WaitUtils.ts
+│   ├── ScreenshotUtils.ts
+│   └── Logger.ts
+│
+├── config/
+│   └── wdio.conf.ts
+│
+└── reports/
+

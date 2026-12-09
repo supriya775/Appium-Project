@@ -1,0 +1,9 @@
+What is wdio.conf.ts?
+It will contain:
+1. Appium server connection details.
+2. Android emulator capabilities.
+3. Application package and activity.
+4. Cucumber feature file location.
+5. Step definition location.
+6. Allure reporting configuration.
+7. Timeouts for satellite data loading.

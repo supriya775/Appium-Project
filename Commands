@@ -1,0 +1,33 @@
+Appium Server vs code
+appium --address 127.0.0.1 --port 4723
+
+
+Android Studio : Ubuntu
+cd ~/Downloads/android-studio-quail4-linux/android-studio
+./bin/studio.sh
+
+
+Appium Inspector
+cd ~/Downloads
+chmod +x Appium-Inspector-2026.11.6-linux-x86_64.AppImage
+./Appium-Inspector-2026.11.6-linux-x86_64.AppImage
+
+Run command 
+npx wdio run ./config/wdio.conf.ts
+
+npx wdio run ./config/wdio.conf.ts
+
+Sat2Farm Capabilities
+
+{
+  "platformName": "Android",
+  "appium:automationName": "UiAutomator2",
+  "appium:deviceName": "emulator-5554",
+  "appium:udid": "emulator-5554",
+  "appium:platformVersion": "17",
+  "appium:appPackage": "com.satyukt.sat2farmgreen",
+  "appium:appActivity": ".LoginSignup.SplashScreen",
+  "appium:noReset": true,
+  "appium:newCommandTimeout": 300
+}
+
