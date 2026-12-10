@@ -3,18 +3,15 @@ pipeline {
     agent any
 
     stages {
-
         stage('Checkout') {
             steps {
-                echo 'Checking out Sat2Farm Appium Automation'
                 checkout scm
             }
         }
 
         stage('Install Dependencies') {
             steps {
-                echo 'Installing Node dependencies'
-                sh 'npm install'
+                sh 'npm ci'
             }
         }
 
@@ -22,8 +19,25 @@ pipeline {
             steps {
                 sh 'node --version'
                 sh 'npm --version'
-                echo 'Environment verification completed'
+                sh 'adb devices'
             }
+        }
+
+        stage('Run Appium Tests') {
+            steps {
+                withCredentials([
+                    string(credentialsId: 'sat2farm-mobile', variable: 'TEST_MOBILE'),
+                    string(credentialsId: 'sat2farm-password', variable: 'TEST_PASSWORD')
+                ]) {
+                    sh 'npm test'
+                }
+            }
+        }
+    }
+
+    post {
+        always {
+            echo 'Sat2Farm automation pipeline completed.'
         }
     }
 }
