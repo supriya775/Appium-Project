@@ -1,7 +1,9 @@
 
 pipeline {
     agent any
-
+environment {
+    PATH = "/home/user/.nvm/versions/node/v22.23.5/bin:/usr/lib/android-sdk/platform-tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+}
     stages {
         stage('Checkout') {
             steps {
