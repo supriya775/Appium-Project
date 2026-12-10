@@ -7,7 +7,7 @@ Feature: Sat2Farm Green Application Login
     Then the Consumer screen should be displayed
     When the user clicks the Consumer button
     And the user selects country Guyana
-    And the user enters mobile number "6091212"
-    And the user enters password "Test@1212"
+    And the user enters mobile number ""
+    And the user enters password ""
     And the user clicks the Sign In button
     Then the Sat2Farm Green Home Page should be displayed
