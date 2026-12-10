@@ -1,0 +1,13 @@
+# Environment credentials
+.env
+
+# Node dependencies
+node_modules/
+
+# Test reports
+reports/
+allure-results/
+allure-report/
+
+# Logs
+*.log

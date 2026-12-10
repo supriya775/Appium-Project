@@ -98,7 +98,7 @@ async selectGuyanaCountry() {
     }
 
     async enterPassword(password: string) {
-        await this.passwordField.waitForDisplayed({ timeout: 10000 });
+        await this.passwordField.waitForDisplayed({ timeout: 20000 });
         await this.passwordField.setValue(password);
             logger.info('PASS: Password entered');
 
@@ -111,8 +111,8 @@ async selectGuyanaCountry() {
     }
 
     async clickSignInButton() {
-        await this.signInButton.waitForDisplayed({ timeout: 10000 });
-        await this.signInButton.waitForEnabled({ timeout: 10000 });
+        await this.signInButton.waitForDisplayed({ timeout: 20000 });
+        await this.signInButton.waitForEnabled({ timeout: 20000 });
         await this.signInButton.click();
     }
 

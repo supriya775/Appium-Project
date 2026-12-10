@@ -1,4 +1,4 @@
-
+import 'dotenv/config';
 import { Given, When, Then } from '@wdio/cucumber-framework';
 import { expect, driver } from '@wdio/globals';
 import LoginButtonClick from '../pages/LoginButtonClick';
@@ -43,13 +43,25 @@ When('the user selects country Guyana', async () => {
     await LoginButtonClick.selectGuyanaCountry();
 });
 
-// Enter mobile number
-When('the user enters mobile number {string}', async (number: string) => {
+// Enter mobile number from environment variable
+When('the user enters mobile number', async () => {
+    const number = process.env.TEST_MOBILE;
+
+    if (!number) {
+        throw new Error('TEST_MOBILE is not configured');
+    }
+
     await LoginButtonClick.enterMobileNumber(number);
 });
 
-// Enter password
-When('the user enters password {string}', async (password: string) => {
+// Enter password from environment variable
+When('the user enters password', async () => {
+    const password = process.env.TEST_PASSWORD;
+
+    if (!password) {
+        throw new Error('TEST_PASSWORD is not configured');
+    }
+
     await LoginButtonClick.enterPassword(password);
 });
 
