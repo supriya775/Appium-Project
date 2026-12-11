@@ -52,3 +52,4 @@ pipeline {
         echo 'Sat2Farm automation pipeline completed.'
     }
 }
+}
