@@ -19,15 +19,17 @@ pipeline {
             }
         }
 
-        stage('Verify Environment') {
-            steps {
-                sh 'node --version'
-                sh 'npm --version'
-                sh 'java -version'
-                sh 'adb version'
-                sh 'adb devices'
-            }
-        }
+      stage('Verify Environment') {
+    steps {
+        sh 'node --version'
+        sh 'npm --version'
+        sh 'java -version'
+        sh 'adb version'
+        sh 'adb devices'
+        sh 'curl -f http://127.0.0.1:4723/status'
+        sh 'adb -s emulator-5554 shell getprop sys.boot_completed'
+    }
+}
 
         stage('Run Appium Tests') {
             steps {
