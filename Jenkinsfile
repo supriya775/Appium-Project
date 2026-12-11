@@ -44,8 +44,11 @@ pipeline {
     }
 
     post {
-        always {
-            echo 'Sat2Farm automation pipeline completed.'
-        }
+    always {
+        allure includeProperties: false,
+               jdk: '',
+               results: [[path: 'reports/allure-results']]
+
+        echo 'Sat2Farm automation pipeline completed.'
     }
 }
