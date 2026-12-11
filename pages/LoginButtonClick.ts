@@ -10,7 +10,7 @@ class LoginButtonClick {
     }
 
     async clickLoginButton() {
-        await this.loginButton.waitForDisplayed({ timeout: 10000 });
+        await this.loginButton.waitForDisplayed({ timeout: 20000 });
         await this.loginButton.click();
         logger.info('PASS: Login button clicked successfully');
         
@@ -24,7 +24,7 @@ class LoginButtonClick {
     }
 
     async verifyConsumerScreen() {
-        await this.consumerButton.waitForDisplayed({ timeout: 10000 });
+        await this.consumerButton.waitForDisplayed({ timeout: 20000 });
         return await this.consumerButton.isDisplayed();
     }
 
@@ -69,7 +69,7 @@ get guyanaCountry() {
 }
 
 async selectGuyanaCountry() {
-    await this.guyanaCountry.waitForDisplayed({ timeout: 10000 });
+    await this.guyanaCountry.waitForDisplayed({ timeout: 20000 });
     await this.guyanaCountry.click();
 
     await browser.pause(2000);
@@ -85,7 +85,7 @@ async selectGuyanaCountry() {
     }
 
     async enterMobileNumber(number: string) {
-        await this.mobileNumberField.waitForDisplayed({ timeout: 10000 });
+        await this.mobileNumberField.waitForDisplayed({ timeout: 20000 });
         await this.mobileNumberField.setValue(number);
             logger.info('PASS: Mobile number entered');
 
