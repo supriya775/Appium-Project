@@ -12,7 +12,14 @@ export const config: WebdriverIO.Config = {
     services: [],
 
     framework: 'cucumber',
-
+    reporters: [
+    'spec',
+    ['allure', {
+        outputDir: './reports/allure-results',
+        disableWebdriverStepsReporting: false,
+        disableWebdriverScreenshotsReporting: false
+    }]
+],
     cucumberOpts: {
         require: ['./step-definitions/**/*.ts'],
         timeout: 180000

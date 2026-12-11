@@ -11,3 +11,7 @@ allure-report/
 
 # Logs
 *.log
+
+# Local logs and backup files
+logs/
+*.save
